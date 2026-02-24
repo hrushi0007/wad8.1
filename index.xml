@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="s.xsl"?>
+
+<StudentDetails>
+	
+	<Student>
+		<name>Hrushi</name>
+		<serial>760</serial>
+		<Branch>CSE</Branch>
+		<Age>20</Age>
+	</Student>
+	
+	<Student>
+		<name>Vivek</name>
+		<serial>707</serial>
+		<Branch>CSE</Branch>
+		<Age>20</Age>
+	</Student>
+	
+	<Student>
+		<name>Vishnu</name>
+		<serial>788</serial>
+		<Branch>CSE</Branch>
+		<Age>20</Age>
+	</Student>
+	
+	<Student>
+		<name>Joel</name>
+		<serial>706</serial>
+		<Branch>CSE</Branch>
+		<Age>20</Age>
+	</Student>
+	
+	<Student>
+		<name>Poojitha</name>
+		<serial>765</serial>
+		<Branch>CSE</Branch>
+		<Age>23</Age>
+	</Student>
+	<Student>
+		<name>Bhavya</name>
+		<serial>815</serial>
+		<Branch>CSE</Branch>
+		<Age>20</Age>
+	</Student>
+	<Student>
+		<name>nirmal</name>
+		<serial>474</serial>
+		<Branch>CSE</Branch>
+		<Age>21</Age>
+	</Student>
+	<Student>
+		<name>Abhi</name>
+		<serial>470</serial>
+		<Branch>CSE</Branch>
+		<Age>21</Age>
+	</Student>
+	<Student>
+		<name>Mohan</name>
+		<serial>765</serial>
+		<Branch>CSE</Branch>
+		<Age>20</Age>
+	</Student>
+	<Student>
+		<name>bharat</name>
+		<serial>734</serial>
+		<Branch>CSE</Branch>
+		<Age>23</Age>
+	</Student>
+	
+	
+</StudentDetails>
